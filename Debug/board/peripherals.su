@@ -1,0 +1,5 @@
+/Users/tasbiarora/Desktop/basic/Seh500-Project/CMSIS/core_cm4.h:1679:22:__NVIC_EnableIRQ	16	static
+/Users/tasbiarora/Desktop/basic/Seh500-Project/drivers/fsl_common_arm.h:499:24:EnableIRQ	24	static
+../board/peripherals.c:108:13:GPIOA_init	8	static
+../board/peripherals.c:117:6:BOARD_InitPeripherals	8	static
+../board/peripherals.c:126:6:BOARD_InitBootPeripherals	8	static

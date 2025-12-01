@@ -1,0 +1,8 @@
+/Users/tasbiarora/Desktop/basic/Seh500-Project/drivers/fsl_gpio.h:191:20:GPIO_PortSet	16	static
+/Users/tasbiarora/Desktop/basic/Seh500-Project/drivers/fsl_gpio.h:206:20:GPIO_PortClear	16	static
+../source/Seh500-Project.c:30:6:init_adc	4	static
+../source/Seh500-Project.c:49:10:read_adc	4	static
+../source/Seh500-Project.c:70:6:select_print_mode	16	static
+../source/Seh500-Project.c:92:5:main	40	static
+../source/Seh500-Project.c:175:6:SW3_GPIOA_IRQHANDLER	16	static
+../source/Seh500-Project.c:196:6:PORTA_IRQHandler	8	static
